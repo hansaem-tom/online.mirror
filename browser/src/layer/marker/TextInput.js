@@ -823,6 +823,11 @@ window.L.TextInput = window.L.Layer.extend({
 			this._map.mention.handleMentionInput(ev, newPara);
 		}
 
+		// special handling for the '!' shortcut menu in presentations
+		if (this._map.getDocType() === 'presentation' && this._map.shortcutMenu) {
+			this._map.shortcutMenu.handleShortcutInput(ev);
+		}
+
 		this._statusLog('_onInput ]');
 	},
 
@@ -996,6 +1001,8 @@ window.L.TextInput = window.L.Layer.extend({
 
 				if (id === 'mentionPopup')
 					this._map.mention.closeMentionPopup(false);
+				else if (id === 'shortcutMenuPopup')
+					this._map.shortcutMenu.closeShortcutMenuPopup(false);
 				else if (id === 'formulaautocompletePopup')
 					this._map.fire('closepopup');
 			}
@@ -1148,6 +1155,7 @@ window.L.TextInput = window.L.Layer.extend({
 		}
 
 		this._handleKeyDownForPopup(ev, 'mentionPopup');
+		this._handleKeyDownForPopup(ev, 'shortcutMenuPopup');
 		this._handleKeyDownForPopup(ev, 'formulaautocompletePopup');
 	},
 

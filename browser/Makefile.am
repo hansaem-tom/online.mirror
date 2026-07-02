@@ -701,6 +701,7 @@ COOL_JS_LST =\
 	src/control/Control.QuickFindPanel.ts \
 	src/control/AutoCompletePopup.ts \
 	src/control/Control.Mention.ts \
+	src/control/Control.ShortcutMenu.ts \
 	src/control/Control.FormulaUsagePopup.ts \
 	src/control/Control.FormulaAutoCompletePopup.ts \
 	src/control/Control.AutoFillPreviewTooltip.ts \
@@ -1461,6 +1462,7 @@ pot:
 		src/control/Control.JSDialogBuilder.js \
 		src/control/Control.LanguageDialog.js \
 		src/control/Control.Mention.ts \
+		src/control/Control.ShortcutMenu.ts \
 		src/control/Control.Menubar.ts \
 		src/control/Control.MobileBottomBar.js \
 		src/control/Control.MobileSearchBar.ts \
